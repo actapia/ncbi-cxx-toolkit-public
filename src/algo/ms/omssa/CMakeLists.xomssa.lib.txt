@@ -9,7 +9,7 @@ NCBI_begin_lib(xomssa)
     blast omssa pepXML
     seqdb xcompress xconnect
     xregexp
-    pepXML omssa
+    pepXML omssa blastdb
   )
   NCBI_project_watchers(lewisg slottad)
 NCBI_end_lib()
